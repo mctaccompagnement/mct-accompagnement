@@ -172,7 +172,7 @@ hr{
   :root{ --pad: 18px; }
   .hero{ height: 180px; }
   h1.title{ font-size: 32px; }
-  .subtitle{ margin-left: 0; }
+  .subtitle, .subtitle-detail{ margin-left: 0; }
   .legal-wrap{
     gap: 18px;
   }
