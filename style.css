@@ -181,13 +181,19 @@ hr{
 
 /* Optionnel: mode sombre auto, très léger */
 @media (prefers-color-scheme: dark){
-  body{ background:#0f0f10; color:#f2f2f2; }
   :root{
-    --muted: rgba(255,255,255,.65);
+    --text: #f2f2f2;
+    --muted: rgba(255,255,255,.72);
     --border: rgba(255,255,255,.12);
     --link: #7ab0ff;
-  /* Fix titres + sous-titre */
-  h2{ color: rgba(255,255,255,.90); }
-  .subtitle{ color: rgba(255,255,255,.72); }
+  }
+
+  html, body{
+    background: #0f0f10;
+    color: var(--text);
+  }
+
+  h2{
+    color: rgba(255,255,255,.90);
   }
 }
