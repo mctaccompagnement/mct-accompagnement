@@ -179,7 +179,7 @@ hr{
 }
 
 
-/* Optionnel: mode sombre auto, très léger */
+/* Mode sombre */
 @media (prefers-color-scheme: dark){
   :root{
     --text: #f2f2f2;
@@ -196,7 +196,9 @@ hr{
   h2{
     color: rgba(255,255,255,.90);
   }
+}
 
+/* Menu de navigation */
 .navigation {
   display: flex;
   flex-wrap: wrap;
@@ -221,8 +223,20 @@ hr{
   text-underline-offset: 5px;
 }
 
+/* Couleur du menu en mode sombre */
 @media (prefers-color-scheme: dark) {
   .navigation a {
     color: #d4ae68;
   }
+}
+
+/* Défilement fluide vers les ancres */
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+h2[id] {
+  scroll-margin-top: 24px;
 }
