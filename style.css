@@ -196,4 +196,30 @@ hr{
   h2{
     color: rgba(255,255,255,.90);
   }
+
+  .navigation {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 18px;
+  padding: 14px 0;
+  margin: 24px 0;
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+}
+
+.navigation a {
+  font-size: 14px;
+  color: var(--muted);
+}
+
+.navigation a:hover {
+  color: var(--text);
+  text-decoration: underline;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}
 }
