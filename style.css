@@ -152,11 +152,11 @@ hr{
 }
 /* La photo reste petite et discrète */
 .portrait{
-  width: 72px;
-  height: 90px;
+  width: 96px;
+  height: 120px;
   object-fit: cover;
   border-radius: 12px;
-  opacity: 0.88;
+  opacity: 1;
   display: block;
 }
 
