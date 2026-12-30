@@ -152,8 +152,8 @@ hr{
 }
 /* La photo reste petite et discrète */
 .portrait{
-  width: 96px;
-  height: 120px;
+  width: 144px;
+  height: 180px;
   object-fit: cover;
   border-radius: 12px;
   opacity: 1;
